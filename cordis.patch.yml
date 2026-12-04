@@ -1,0 +1,6 @@
+- insert:
+    - id: dl-watch
+      name: 'dsh-dl-watch'
+      config:
+        port: 8090
+        watches: []

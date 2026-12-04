@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Download watch",
+    "description": "A strip above the composer showing live speed, per-file progress and ETA for segmented downloads. The host scans watched part directories and merged files and serves /status.json on 127.0.0.1:8090; drag either edge handle to resize, double-click to reset, collapse to a pill, auto-hides when everything is complete.",
+    "detail": "docs/DETAIL.md"
+  }
+}
